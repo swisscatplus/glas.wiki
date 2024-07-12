@@ -39,7 +39,7 @@ When the need of high experiment throughput arise, transferring plates, molecule
 
 ## How does GLAS accomplish its goal?
 
-GLAS foes this by:
+GLAS does this by:
 - Accepting new tasks that maps to a predefined workflow involving various equipment with optional argument, and execute them in a thread.
 - Logging actions during the execution to trace back any error that might have been raised.
 - Recovering from execution error through the manual action of an operator to continue a paused task.
