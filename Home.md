@@ -1,3 +1,22 @@
+<div align="center">
+  <a href="https://github.com/swisscatplus/task-scheduler">
+    <img src="https://images.squarespace-cdn.com/content/v1/6012a0a1f4c67c587a8eff67/d7731755-2fa3-4548-bf1e-5a25182d67ae/Combined+Logo+CAT-ETH-EPFL+%282%29.png?format=1500w" alt="Logo" height="80">
+  </a>
+
+  <h1 align="center">GLAS - Git-based Lab Automated Scheduler or Get Lab Automation Simplified</h1>
+
+  <p align="center">
+    In this wiki, you will find all the necessary documentation to understand and use GLAS in your laboratory.
+    <br />
+    <a href="https://github.com/swisscatplus/glas"><strong>Explore the code »</strong></a>
+    <br />
+    <br />
+    <a href="https://github.com/swisscatplus/glas/issues">Report Mistake</a>
+    ·
+    <a href="https://github.com/swisscatplus/glas/issues">Request Feature</a>
+  </p>
+</div>
+
 ## What is GLAS?
 
 GLAS _(Git-based Lab Automated Scheduler or Get Lab Automation Simplified)_ is a laboratory automation scheduler that can be tailored to any environment. The fundamental idea behind this architecture is high versatility, allowing the implementation of GLAS is both partially and fully automated experimental science laboratories. By offering an open-source scheduling environment, our aim is to foster the development of accessible and adaptable laboratory automation solutions within the scientific community.
