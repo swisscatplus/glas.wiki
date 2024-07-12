@@ -31,12 +31,6 @@ GLAS is designed to do the following:
 - Save all progress in a database allowing the making of statistic.
 - Capable of being implemented in numerous laboratory layouts.
 
-## What problem does GLAS solve?
-
-Laboratory automation is becoming a central aspect of modern chemistry and more generally of experimental and digital sciences. Automation enables the generation of data at a faster rate reduces the likelihood of human error, and introduces automatic sample control sequences, thereby enhancing the systematicity of data acquisition.
-
-When the need of high experiment throughput arise, transferring plates, molecule synthesis, and analytics become very challenging for humans. Thus the proposition of GLAS.
-
 ## How does GLAS accomplish its goal?
 
 GLAS does this by:
