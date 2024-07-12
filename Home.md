@@ -37,3 +37,5 @@ GLAS foes this by:
 	author = {Cousty, Jean-Charles and Cavagna, Tanguy and Schmidt, Alec and Mariano, Edy and Villat, Keyan and Miéville, Pascal}
 }
 ```
+
+Learn more about [the requirements](https://github.com/swisscatplus/glas/wiki/1.-Requirements) and [how to install it](https://github.com/swisscatplus/glas/wiki/2.-Installation)
