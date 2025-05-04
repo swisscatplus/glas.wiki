@@ -41,13 +41,18 @@ GLAS does this by:
 
 ## Cite this work
 ```bib
-@article{glas,
-	title = {GLAS : An open-source easily expandable Git-based Scheduling Architecture for integral Lab Automation},
-	url = {https://chemrxiv.org/engage/chemrxiv/article-details/668fe32ec9c6a5c07af92c00},
-	doi = {10.26434/chemrxiv-2024-bf0bq-v2},
-	shorttitle = {GLAS},
-	publisher = {{ChemRxiv}},
-	author = {Cousty, Jean-Charles and Cavagna, Tanguy and Schmidt, Alec and Mariano, Edy and Villat, Keyan and Miéville, Pascal}
+@article{D4DD00253A,
+  author    = {Cousty, Jean-Charles and Cavagna, Tanguy and Schmidt, Alec and Mariano, Edy and Villat, Keyan and de Nanteuil, Florian and Miéville, Pascal},
+  title     = {GLAS: an open-source easily expandable Git-based scheduling architecture for integral lab automation},
+  journal   = {Digital Discovery},
+  year      = {2024},
+  volume    = {3},
+  issue     = {12},
+  pages     = {2434-2447},
+  publisher = {RSC},
+  doi       = {10.1039/D4DD00253A},
+  url       = {http://dx.doi.org/10.1039/D4DD00253A},
+  abstract  = {This paper presents GLAS (Git-based Lab Automated Scheduler or Get Lab Automation Simplified){,} an open-source{,} robust{,} and highly expandable Git-based architecture designed for laboratory automation. GLAS can be deployed in both partially and fully automated experimental science laboratories{,} enabling the development of a multi-layer scheduling system while maintaining a systematic architecture grounded in a Git repository. We demonstrate the applicability of GLAS through case studies from the Swiss Cat+ automated chemistry laboratory{,} showcasing its versatility and potential for widespread applicability in various laboratory automation contexts. By offering an open-source scheduling environment{,} our aim is to foster the development of accessible and adaptable laboratory automation solutions within the scientific community.}
 }
 ```
 
